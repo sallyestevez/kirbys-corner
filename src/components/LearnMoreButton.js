@@ -1,10 +1,11 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
-function LearnMoreButton() {
+function LearnMoreButton({ to }) {
   return (
-    <div className="button">
+    <Link className="button" to={to}>
       <p>Learn More</p>
-    </div>
+    </Link>
   );
 }
 

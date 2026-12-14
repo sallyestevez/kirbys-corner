@@ -12,6 +12,9 @@ import Home from "./pages/Home";
 import Characters from "./pages/character-pages/Characters";
 import Games from "./pages/game-pages/Games";
 
+// Games Pages
+import PlanetRobobot from "./pages/game-pages/PlanetRobobot";
+
 // Layout component for scroll-to-top
 function Layout() {
   return (
@@ -53,6 +56,28 @@ function App() {
           //   path: "quiz",
           //   element: <Quiz />
           // },
+          {
+            path: "/games/planet-robobot",
+            element: <PlanetRobobot />,
+          },
+        ],
+      },
+      {
+        path: "/games",
+        element: <Layout />,
+        children: [
+          {
+            path: "/games/planet-robobot",
+            element: <PlanetRobobot />,
+          },
+          {
+            path: "/games/squeak-squad",
+            element: <PlanetRobobot />,
+          },
+          {
+            path: "/games/star-allies",
+            element: <PlanetRobobot />,
+          },
         ],
       },
     ],

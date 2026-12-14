@@ -13,7 +13,7 @@ function FeaturedGame({ item }) {
             <div className="game-text">
               <h3 className="game-title">{game.title}</h3>
               <p>{game.tagline}</p>
-              <LearnMoreButton />
+              <LearnMoreButton to={`/games/${game.id}`} />
             </div>
           </div>
         );

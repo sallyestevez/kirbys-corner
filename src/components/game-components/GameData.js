@@ -28,13 +28,13 @@ var GameData = [
     tagline: "Kirby Teaches Players About The Power Of Friendship",
   },
   // 3
-  {
-    id: "return-to-dream-land",
-    title: "Kirby's Return to Dream Land",
-    image: PlanetRobobotArt,
-    alt: "Kirby's Return to Dream Land key art",
-    tagline: "Kirby Teaches Players About Lies And Betrayal",
-  },
+  // {
+  //   id: "return-to-dream-land",
+  //   title: "Kirby's Return to Dream Land",
+  //   image: PlanetRobobotArt,
+  //   alt: "Kirby's Return to Dream Land key art",
+  //   tagline: "Kirby Teaches Players About Lies And Betrayal",
+  // },
 ];
 
 export default GameData;
