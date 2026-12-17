@@ -1,7 +1,7 @@
 import { React, useState } from "react";
 import { Link } from "react-router-dom";
 import { ReactComponent as Hamburger } from "./images/hamburger-menu.svg";
-import KirbyLogo from "../components/images/Ecstatic_Kirby.png";
+import KirbyLogo from "./images/kirby-imgs/Ecstatic_Kirby.png";
 
 // code used as reference: https://www.codevertiser.com/reactjs-responsive-navbar/
 function Header() {

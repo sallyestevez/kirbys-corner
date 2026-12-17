@@ -1,5 +1,5 @@
 import React from "react";
-import HomeHeroImage from "././images/A_Dream_Above_The_Clouds.png";
+import HomeHeroImage from "./images/header-imgs/A_Dream_Above_The_Clouds.png";
 
 function HeroImage() {
   return (

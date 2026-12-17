@@ -9,7 +9,7 @@ import GameData from "../components/game-components/GameData";
 
 // images
 import HeroImage from "../components/HeroImage";
-import KirbyImgHome from "../components/images/Kirby.png";
+import KirbyImgHome from "../components/images/kirby-imgs/Kirby.png";
 
 function Home() {
   return (

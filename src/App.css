@@ -290,6 +290,48 @@ html {
   z-index: 1;
 }
 
+.featured-characters-section {
+  /* background-color: rgba(63, 140, 226, 0.5); */
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 64px;
+  justify-content: center;
+  margin: 20px auto;
+  max-width: 1120px;
+  padding: 10px 25px 25px;
+}
+
+.featured-characters-title {
+  color: var(--title-color);
+  flex: 0 0 100%;
+  font-family: var(--accent-font);
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.featured-character {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.featured-character-image {
+  border-radius: 6px;
+  height: 300px;
+  object-fit: contain;
+  width: 100%;
+}
+
+.character-name {
+  color: var(--subtitle-color);
+  font-family: var(--accent-font);
+  font-size: 32px;
+  text-align: center;
+}
+
 @media (max-width: 959px) {
   .page-wrapper {
     margin: 0 auto;
@@ -299,6 +341,15 @@ html {
 
   .nav-elements ul li:not(:last-child) {
     margin-right: 30px;
+  }
+
+  .featured-characters-section {
+    gap: 28px 24px;
+    flex-wrap: wrap;
+  }
+
+  .featured-character {
+    flex-basis: calc((100% - 24px) / 2);
   }
 }
 
@@ -396,5 +447,23 @@ html {
 
   .kirby-game {
     flex-basis: 100%;
+  }
+
+  .featured-characters-section {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .featured-characters-title {
+    font-size: 32px;
+  }
+
+  .featured-character {
+    flex-basis: 100%;
+  }
+
+  .featured-character-image {
+    /* max-height: 250px; */
+    max-width: 250px;
   }
 }

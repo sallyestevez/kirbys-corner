@@ -1,6 +1,6 @@
-import PlanetRobobotArt from "../images/PlanetRobobot.jpg";
-import SqueakSquadArt from "../images/SqueakSquad.png";
-import StarAlliesArt from "../images/StarAllies.jpg";
+import PlanetRobobotArt from "../images/game-imgs/PlanetRobobot.jpg";
+import SqueakSquadArt from "../images/game-imgs/SqueakSquad.png";
+import StarAlliesArt from "../images/game-imgs/StarAllies.jpg";
 
 var GameData = [
   // 0

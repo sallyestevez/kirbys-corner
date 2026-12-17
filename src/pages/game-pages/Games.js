@@ -5,7 +5,7 @@ import KirbyGames from "../../components/KirbyGames";
 import GameData from "../../components/game-components/GameData";
 
 // images
-import GamesHeroImage from "../../components/images/Chasing_Our_Dreams.png";
+import GamesHeroImage from "../../components/images/header-imgs/Chasing_Our_Dreams.png";
 
 function Games() {
   return (
